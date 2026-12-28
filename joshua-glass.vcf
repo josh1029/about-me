@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Glass;Joshua;;;
+FN:Joshua Glass
+TITLE:Digital Manufacturing Architect
+EMAIL;TYPE=INTERNET,PREF:josh1029@gmail.com
+item1.URL;TYPE=PREF:https://www.joshua.glass/
+item1.X-ABLabel:Website
+item2.URL:https://www.linkedin.com/in/joshcglass/
+item2.X-ABLabel:LinkedIn
+END:VCARD
