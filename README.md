@@ -6,7 +6,8 @@ It is plain HTML and CSS with no build step. To preview it, open `index.html` in
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The page |
+| `index.html` | The main page |
+| `card.html` | The phone business card |
 | `assets/` | Styles, photos and the QR code |
 | `joshua-glass.vcf` | The contact card behind the Save contact buttons |
 | `favicon.svg` | The browser tab icon |
